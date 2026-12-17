@@ -1,4 +1,4 @@
 { pkgs, ... }: {
-  programs.adb.enable = true;
+  # programs.adb.enable = true;
   users.users.isaac.extraGroups = ["adbusers"];
 }

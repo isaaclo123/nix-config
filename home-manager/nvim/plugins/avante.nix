@@ -1,7 +1,7 @@
 { pkgs, ...}: {
   programs.nixvim = {
     plugins.avante = {
-      enable = true;
+      enable = false;
       settings = {
         provider = "copilot";
         auto_suggestions_provider = "copilot";

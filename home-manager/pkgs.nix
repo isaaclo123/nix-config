@@ -34,7 +34,7 @@
     ssm-session-manager-plugin
 
     postman
-    python311Packages.python-kasa
+    python312Packages.python-kasa
 
     audacity
     gimp
@@ -131,7 +131,7 @@
     vulkan-tools
 
     ncdu
-    ente-desktop
+    unstable.ente-desktop
 
     unstable.yt-dlp
 
