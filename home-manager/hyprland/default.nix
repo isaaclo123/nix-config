@@ -77,6 +77,7 @@ in
 
       general = {
         border_size = 3;
+        layout = "dwindle";
       };
 
       misc = {
