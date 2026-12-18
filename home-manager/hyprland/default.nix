@@ -106,7 +106,6 @@ in
       "$terminal" = "kitty";
 
       dwindle = {
-        pseudotile = true; # master switch for pseudotiling
         preserve_split = true;
       };
 
@@ -121,10 +120,10 @@ in
       
       windowrule = [
         # "float,^(mpv)$"
-        "tile,class:(^mpv$)"
-        "suppressevent fullscreen,class:(^mpv$)"
-        "suppressevent maximize,class:(^mpv$)"
-        "pseudo,class:(fcitx)" # chinese
+        "match:class ^(mpv$), tile true"
+        "match:class ^(mpv$), suppress_event fullscreen"
+        "match:class ^(mpv$), suppress_event maximize"
+        "match:class ^(fcitx), pseudo true" # chinese
       ];
 
       # Move/resize windows with mainMod + LMB/RMB and dragging
@@ -152,7 +151,7 @@ in
         "$mod, B, exec, qutebrowser"
         "$mod, F, fullscreen"
         "$mod, S, pseudo" # dwindle
-        "$mod, V, togglesplit" # dwindle
+        "$mod, V, layoutmsg, togglesplit" # dwindle
 
         "$mod, DELETE, exec, hyprlock" # sleep
 
